@@ -1,0 +1,58 @@
+# Python 缓存与运行产物
+__pycache__/
+.___pycache__
+*.py[cod]
+*$py.class
+*.so
+
+# IDE 与编辑器配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# C++ 编译构建产物
+polar_camera_work/build/
+*.o
+*.obj
+*.out
+
+# 模型权重与训练日志
+*.pth
+*.pt
+*.ckpt
+polar_camera_py/checkpoints/
+polar_camera_py/logs/
+
+# TensorRT 引擎（强绑定硬件架构与 TensorRT 版本）
+*.engine
+*.trt
+*.plan
+
+# ONNX 模型（仅上传 polar_orin_nano_256.onnx）
+*.onnx
+!polar_camera_py/optimized_model/polar_orin_nano_256.onnx
+
+# 参考论文等 PDF 文件
+*.pdf
+
+# 本地临时文件与历史备份
+polar_camera_work/bf.txt
+polar_camera_work/bf2
+polar_camera_work/persist.json
+polar_camera_work/opr.txt
+polar_camera_py/optimized_model/snapshot_025.png
+captured_data/
+
+# 测试结果图（仅保留 10 张覆盖多角度与多浊度的代表图）
+polar_camera_py/output/*
+!polar_camera_py/output/45-1.00_color_card.png
+!polar_camera_py/output/45-1.76_coral.png
+!polar_camera_py/output/45-2.52_wood.png
+!polar_camera_py/output/45-3.28_badminton.png
+!polar_camera_py/output/45-4.04_pineapple.png
+!polar_camera_py/output/45-5.56_gold.png
+!polar_camera_py/output/60-1.00_deer.png
+!polar_camera_py/output/60-1.76_china.png
+!polar_camera_py/output/60-3.28_glass.png
+!polar_camera_py/output/60-4.04_tea.png
